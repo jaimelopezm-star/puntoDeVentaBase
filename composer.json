@@ -1,0 +1,19 @@
+{
+    "name": "framelova/control-finanzas",
+    "type": "project",
+    "license": "ISC",
+    "autoload": {
+        "psr-4": {
+            "Framelova\\ControlFinanzas\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Framelova",
+            "email": "contacto@framelova.com"
+        }
+    ],
+    "require": {
+        "mike42/escpos-php": "^2.2"
+    }
+}
